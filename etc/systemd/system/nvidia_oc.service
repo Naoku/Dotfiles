@@ -1,0 +1,11 @@
+[Unit]
+Description=NVIDIA Overclocking Service
+After=network.target
+
+[Service]
+ExecStart=/home/main/.config/nvidia_oc/nvidia_oc set --index 0 --min-clock 400 --freq-offset 180 --mem-offset 839 --max-clock 2200
+User=root
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

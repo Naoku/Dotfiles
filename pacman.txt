@@ -1,0 +1,2 @@
+sudo pacman -S grim slurp hyprland hyprlock hypridle xdg-desktop-portal-hyprland swww dunst waybar alacritty nvim yazi rofi wl-clipboard pipewire wireplumber pipewire-pulse pipewire-alsa  
+yay -S brillo zen-browser-bin
